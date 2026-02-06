@@ -1,6 +1,7 @@
 # layoffs-datacleaning-sql
 Practice Project cleaning data with Alex the analyst on YouTube 
 created an SQL Data Cleaning Project using the layoffs Dataset
+The Layoff data was originally a .CSV file
 
 This project focused on cleaning and preparing a global layoffs dataset using SQL in order to transform the raw data into a structured analysis.
 

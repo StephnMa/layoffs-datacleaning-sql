@@ -1,4 +1,4 @@
-# layoffs-datacleaning-sql
+[layoffs_data_cleaning.sql](https://github.com/user-attachments/files/25140794/layoffs_data_cleaning.sql)# layoffs-datacleaning-sql
 Practice Project cleaning data with Alex the analyst on YouTube 
 created an SQL Data Cleaning Project using the layoffs Dataset
 The Layoff data was originally a .CSV file
@@ -30,8 +30,7 @@ This project focused on cleaning and preparing a global layoffs dataset using SQ
 ##  Key Learning Outcomes
 This project demonstrates how to design repeatable SQL cleaning workflows and handle messy real-world datasets.
 
-[layoffs_data_cleaning.sql](https://github.com/user-attachments/files/25124134/layoffs_data_cleaning.sql)
--- Data cleaning project
+[Uploading layoffs_data_cl-- Data cleaning project
 
 Select *
 FROM layoffs;
@@ -73,23 +72,11 @@ SELECT *
 FROM layoffs_staging
 WHERE company = 'casper' ;
 
-CREATE TABLE `layoffs_staging2` (
-  `company` text,
-  `location` text,
-  `industry` text,
-  `total_laid_off` int DEFAULT NULL,
-  `percentage_laid_off` text,
-  `date` text,
-  `stage` text,
-  `country` text,
-  `funds_raised_millions` int DEFAULT NULL,
-  `row_num` INT 
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
-
 SELECT *
 FROM layoffs_staging2;
 
-INSERT INTO layoffs_staging2
+
+CREATE TABLE layoffs_staging2 AS
 select *,
 ROW_NUMBER() over(
 PARTITION BY company, location,
@@ -203,6 +190,12 @@ FROM layoffs_staging2;
 
 ALTER TABLE layoffs_staging2
 DROP COLUMN row_num;
+
+
+
+eaning.sql…]()
+
+-- Data cleaning project
 
 
 
